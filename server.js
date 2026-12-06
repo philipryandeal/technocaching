@@ -4,15 +4,17 @@ const { readFileSync } = require('node:fs');
 const { join } = require('node:path');
 const page = readFileSync(join(__dirname, 'index.html'));
 const css = readFileSync(join(__dirname, 'style.css'));
+const favicon = readFileSync(join(__dirname, 'lantern.svg'));
 const routes = new Map([
   ['/', ['text/html; charset=utf-8', page]],
+  ['/lantern.svg', ['image/svg+xml', favicon]],
   ['/style.css', ['text/css; charset=utf-8', css]],
   ['/health', ['text/plain; charset=utf-8', 'ok\n']]
 ]);
 http.createServer((req, res) => {
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Referrer-Policy', 'no-referrer');
-  res.setHeader('Content-Security-Policy', "default-src 'none'; style-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'");
+  res.setHeader('Content-Security-Policy', "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'");
   if (req.method !== 'GET' && req.method !== 'HEAD') {
     res.writeHead(405, { Allow: 'GET, HEAD' }); return res.end();
   }
