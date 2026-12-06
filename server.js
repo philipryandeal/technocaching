@@ -3,10 +3,13 @@ const http = require('node:http');
 const { readFileSync } = require('node:fs');
 const { join } = require('node:path');
 const page = readFileSync(join(__dirname, 'index.html'));
+const guide = readFileSync(join(__dirname, 'first-stop.html'));
 const css = readFileSync(join(__dirname, 'style.css'));
 const favicon = readFileSync(join(__dirname, 'lantern.svg'));
 const routes = new Map([
   ['/', ['text/html; charset=utf-8', page]],
+  ['/first-stop', ['text/html; charset=utf-8', guide]],
+  ['/first-stop/', ['text/html; charset=utf-8', guide]],
   ['/lantern.svg', ['image/svg+xml', favicon]],
   ['/style.css', ['text/css; charset=utf-8', css]],
   ['/health', ['text/plain; charset=utf-8', 'ok\n']]
