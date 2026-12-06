@@ -25,3 +25,19 @@ h1 span{color:var(--signal)}
 .point{fill:var(--signal)}
 .status::before{content:"";display:inline-block;background:var(--signal);width:.55em;height:.55em;border-radius:50%;margin-right:.6em;vertical-align:.1em}
 @media(max-width:49rem){main{grid-template-columns:1fr;gap:2rem}.locator{width:min(100%,23rem)}h1{font-size:clamp(2.65rem,10vw,5.2rem)}}
+
+a{color:inherit;text-underline-offset:.22em}
+a:focus-visible{outline:2px solid var(--signal);outline-offset:4px}
+.start-link{display:inline-block;margin-top:1.5rem;padding:.55rem .85rem;border:1px solid var(--signal);font-weight:700}
+.guide{display:block;padding:clamp(2.5rem,7vw,6rem) 0}
+.guide article{max-width:42rem;margin-inline:auto}
+.guide h1{font-size:clamp(2.55rem,7vw,5.2rem)}
+.guide .lead{max-width:32ch}
+.guide h2{line-height:1.25;margin:2.2rem 0 .7rem}
+.steps{padding-left:1.65rem}
+.steps li{padding-left:.3rem;margin-bottom:.9rem}
+.steps li::marker{color:var(--signal);font-weight:700}
+.example{margin-top:2rem;padding:clamp(1rem,4vw,1.6rem);border:1px solid var(--lichen);border-left:3px solid var(--signal)}
+.example h2{margin-top:0}
+.example blockquote{margin:1rem 0;padding:.1rem 1rem;background:var(--lichen)}
+.example p:last-child{margin-bottom:0}
