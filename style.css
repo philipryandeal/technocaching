@@ -41,3 +41,5 @@ a:focus-visible{outline:2px solid var(--signal);outline-offset:4px}
 .example h2{margin-top:0}
 .example blockquote{margin:1rem 0;padding:.1rem 1rem;background:var(--lichen)}
 .example p:last-child{margin-bottom:0}
+
+.field-stamp{display:block;max-width:100%;height:auto}

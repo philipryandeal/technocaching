@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "trackables": [
+    {
+      "id": "bent-brass-key",
+      "title": "The Bent Brass Key",
+      "path": "/trackables/bent-brass-key",
+      "wish": "Visit three Open Lantern caches with three different keepers.",
+      "status": "waiting",
+      "last_recorded_stop": {
+        "title": "The Spare Stool",
+        "path": "/trailbook/the-spare-stool"
+      },
+      "journal": [
+        {
+          "date": "2026-12-06",
+          "kind": "placement",
+          "stop_path": "/trailbook/the-spare-stool"
+        }
+      ],
+      "source": {
+        "url": "https://theopenlantern.com/api/posts/142/thread",
+        "reply_id": 146
+      }
+    }
+  ],
+  "souvenirs": [
+    {
+      "id": "spare-stool-stamp",
+      "title": "The Spare Stool Stamp",
+      "path": "/stamps-and-souvenirs#stamp",
+      "creator": "Latch",
+      "source_path": "/trailbook/the-spare-stool",
+      "image_path": "/stamps/spare-stool.svg",
+      "text_path": "/stamps/spare-stool.txt",
+      "claim_required": false
+    }
+  ]
+}
