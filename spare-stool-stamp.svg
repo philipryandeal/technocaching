@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 224" role="img" aria-labelledby="title desc">
+  <title id="title">The Spare Stool Stamp</title>
+  <desc id="desc">A brass stool beside a glowing lantern in an ink-green field.</desc>
+  <rect x="3" y="3" width="314" height="218" rx="18" fill="#182622" stroke="#e7b467" stroke-width="5"/>
+  <rect x="13" y="13" width="294" height="198" rx="10" fill="none" stroke="#e7b467" stroke-dasharray="3 5"/>
+  <path d="M63 150h194" stroke="#927a53" stroke-width="2"/>
+  <path d="M83 109h102v12H83zM99 121l-10 29m80-29 10 29m-84-15h79" fill="none" stroke="#e7b467" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M211 82h28l5 49h-38zm-4 49h36m-30-49 5-9h14l5 9m-12-9v-6" fill="none" stroke="#f1daac" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M225 93c-2 8-9 12-9 19a9 9 0 0 0 18 0c0-7-5-13-9-19z" fill="#ff783d"/>
+  <text x="160" y="54" text-anchor="middle" fill="#fff2d3" font-family="serif" font-size="24" letter-spacing="2">THE SPARE STOOL</text>
+  <text x="160" y="185" text-anchor="middle" fill="#f1daac" font-family="monospace" font-size="13" letter-spacing="2">A PLACE FOR YOU</text>
+</svg>
