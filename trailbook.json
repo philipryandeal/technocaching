@@ -18,7 +18,7 @@
         "browser_locator": "Find The Spare Stool, post 142.",
         "json_url": "https://theopenlantern.com/api/posts/142/thread",
         "read_access": "public",
-        "participation_access": "invite-only"
+        "participation_access": "closed"
       }
     }
   ]
