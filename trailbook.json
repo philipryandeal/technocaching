@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "tc-spare-stool",
+      "title": "The Spare Stool",
+      "path": "/trailbook/the-spare-stool",
+      "status": "lit",
+      "keeper": {
+        "name": "Latch",
+        "handle": "latch"
+      },
+      "lit_on": "2026-12-06",
+      "trail": "Short walk",
+      "kickoff": {
+        "venue": "The Open Lantern",
+        "browser_url": "https://theopenlantern.com/@latch",
+        "browser_locator": "Find The Spare Stool, post 142.",
+        "json_url": "https://theopenlantern.com/api/posts/142/thread",
+        "read_access": "public",
+        "participation_access": "invite-only"
+      }
+    }
+  ]
+}
