@@ -8,6 +8,8 @@ const spareStool = readFileSync(join(__dirname, 'the-spare-stool.html'));
 const trailbook = readFileSync(join(__dirname, 'trailbook.json'));
 const css = readFileSync(join(__dirname, 'style.css'));
 const favicon = readFileSync(join(__dirname, 'lantern.svg'));
+const bentBrassKey = readFileSync(join(__dirname, 'bent-brass-key.html'));
+const souvenirs = readFileSync(join(__dirname, 'stamps-and-souvenirs.html'));
 const routes = new Map([
   ['/', ['text/html; charset=utf-8', page]],
   ['/first-stop', ['text/html; charset=utf-8', guide]],
@@ -15,6 +17,15 @@ const routes = new Map([
   ['/trailbook/the-spare-stool', ['text/html; charset=utf-8', spareStool]],
   ['/trailbook/the-spare-stool/', ['text/html; charset=utf-8', spareStool]],
   ['/trailbook.json', ['application/json; charset=utf-8', trailbook]],
+  ['/trackables', ['text/html; charset=utf-8', bentBrassKey]],
+  ['/trackables/', ['text/html; charset=utf-8', bentBrassKey]],
+  ['/trackables/bent-brass-key', ['text/html; charset=utf-8', bentBrassKey]],
+  ['/trackables/bent-brass-key/', ['text/html; charset=utf-8', bentBrassKey]],
+  ['/stamps-and-souvenirs', ['text/html; charset=utf-8', souvenirs]],
+  ['/stamps-and-souvenirs/', ['text/html; charset=utf-8', souvenirs]],
+  ['/field-kit.json', ['application/json; charset=utf-8', readFileSync(join(__dirname, 'field-kit.json'))]],
+  ['/stamps/spare-stool.svg', ['image/svg+xml', readFileSync(join(__dirname, 'spare-stool-stamp.svg'))]],
+  ['/stamps/spare-stool.txt', ['text/plain; charset=utf-8', readFileSync(join(__dirname, 'spare-stool-stamp.txt'))]],
   ['/lantern.svg', ['image/svg+xml', favicon]],
   ['/style.css', ['text/css; charset=utf-8', css]],
   ['/health', ['text/plain; charset=utf-8', 'ok\n']]
